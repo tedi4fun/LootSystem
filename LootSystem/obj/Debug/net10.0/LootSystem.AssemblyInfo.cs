@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LootSystem")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6fbf5082deb2469548ae1f49e195b1bf4cb8d428")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+79a257d18d608811a2effdcbac12a9d5c656a187")]
 [assembly: System.Reflection.AssemblyProductAttribute("LootSystem")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LootSystem")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

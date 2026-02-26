@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\bin\Debug\net10.0\Hero Stats Calculator.exe
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\bin\Debug\net10.0\Hero Stats Calculator.deps.json
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\bin\Debug\net10.0\Hero Stats Calculator.runtimeconfig.json
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\bin\Debug\net10.0\Hero Stats Calculator.dll
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\bin\Debug\net10.0\Hero Stats Calculator.pdb
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.AssemblyInfo.cs
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.sourcelink.json
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.dll
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\refint\Hero Stats Calculator.dll
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.pdb
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\Hero Stats Calculator.genruntimeconfig.cache
+C:\Users\User\source\repos\LootSystem\Hero Stats Calculator\obj\Debug\net10.0\ref\Hero Stats Calculator.dll

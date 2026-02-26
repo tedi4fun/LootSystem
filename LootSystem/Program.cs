@@ -1,4 +1,36 @@
 ﻿
+
+
+
+int sumNumbers(int a, int b)
+{
+    return a + b;
+}
+
+double CalculateDMG(double attack, int hits)
+{
+    double dps = attack * hits;
+    return dps;
+}
+
+void Speak(string msg)
+{
+    Console.WriteLine($"user says {msg}");
+}
+
+
+int sum = sumNumbers(6, 7);
+int sum2 = sumNumbers(3, 4);
+Console.WriteLine(sum);
+Console.WriteLine(sum2);
+
+Speak("Hi");
+
+
+
+
+
+
 string[] bossList = {"Lich King","Ragnaros","Onyxia"};
 
 string[] lichKing = {"Sword of Arthas", "Frostbolt Staff", "Shadowfang", "tupiq mount", "na bojidar noja"};
