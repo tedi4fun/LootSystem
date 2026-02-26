@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\LootSystem\LootSystem\bin\Debug\net10.0\LootSystem.exe
+C:\Users\User\source\repos\LootSystem\LootSystem\bin\Debug\net10.0\LootSystem.deps.json
+C:\Users\User\source\repos\LootSystem\LootSystem\bin\Debug\net10.0\LootSystem.runtimeconfig.json
+C:\Users\User\source\repos\LootSystem\LootSystem\bin\Debug\net10.0\LootSystem.dll
+C:\Users\User\source\repos\LootSystem\LootSystem\bin\Debug\net10.0\LootSystem.pdb
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.AssemblyInfo.cs
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.sourcelink.json
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.dll
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\refint\LootSystem.dll
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.pdb
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\LootSystem.genruntimeconfig.cache
+C:\Users\User\source\repos\LootSystem\LootSystem\obj\Debug\net10.0\ref\LootSystem.dll
